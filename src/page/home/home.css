@@ -1,0 +1,137 @@
+
+.hero {
+    position: relative;
+    margin-bottom: 80px;
+    padding-top: 20px;
+}
+.hero .swiper-button-prev,
+.hero .swiper-button-next{
+        display: none;
+    }
+
+.swiper-slide .content {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 5%;
+}
+
+.swiper-slide .content h4 {
+    text-transform: uppercase;
+    font-size: 1vw;
+    font-style: italic;
+    font-weight: normal;
+    margin-bottom: 0.4vw;
+}
+
+.swiper-slide .content h3 {
+    font-size: 3vw;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+    color: var(--main-color);
+    font-weight: bolder;
+    line-height: 1.1;
+}
+
+.swiper-slide .content p {
+    font-size: 1.1vw;
+    margin-top: 2.5vw;
+    margin-bottom: 2.5vw;
+}
+
+/* =============================
+    Responsive
+============================= */
+
+/* Laptop (≤1200px) */
+@media (max-width: 1200px) {
+    .swiper-slide .content h3 {
+        font-size: 36px;
+    }
+    .swiper-slide .content p {
+        font-size: 16px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+}
+
+/* Tablet (≤992px) */
+@media (max-width: 992px) {
+    .swiper-slide .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        left: 8%;
+        top: 45%;
+        transform: translateY(-45%);
+    }
+
+    .swiper-slide .content h4 {
+        font-size: 14px;
+    }
+
+    .swiper-slide .content h3 {
+        font-size: 28px;
+        margin: 0;
+    }
+
+    .swiper-slide .content p {
+        font-size: 14px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    .swiper-button-next:after{
+        font-size: 30px;
+    }
+    .swiper-button-prev:after{
+        font-size: 30px;
+    }
+}
+@media (max-width: 992px) {
+    .hero{
+        margin-bottom: 40px;
+    }
+}
+
+/* Mobile (≤576px) */
+@media (max-width: 576px) {
+    .hero .swiper-button-prev,
+    .hero .swiper-button-next{
+        display: none;
+    }
+    .slide_products{
+        padding: 0;
+    }
+    .swiper-slide .content {
+        position: relative; 
+        top: auto;
+        left: auto;
+        transform: none;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .swiper-slide .content h4 {
+        font-size: 12px;
+    }
+
+    .swiper-slide .content h3 {
+        font-size: 22px;
+        margin-top: 10px;
+    }
+
+    .swiper-slide .content p {
+        font-size: 13px;
+        margin: 10px 0;
+    }
+    .swiper-button-next:after{
+        font-size: 30px;
+        padding-left: 20px;
+        padding-bottom: 3px;
+    }
+    .swiper-button-prev:after{
+        font-size: 30px;
+        padding-right: 20px;
+    }
+}

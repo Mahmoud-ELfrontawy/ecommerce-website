@@ -1,0 +1,140 @@
+:root{
+    --main-color : #0090f0;
+    --p-color : #7b7b7b;
+    --bg-color : #F3F3F3;
+    --color-heading : #253237;
+    --border-color : #d6d6d6d5;
+    --white-color: #fff;
+}
+
+.sec_form {
+    margin: 30px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.form_container {
+    width: 350px;
+    background: #fff;
+    box-shadow: rgb(0, 0, 0, 0.20) 0 3px 10px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 20px 30px;
+}
+
+.title {
+    color: var(--dark-color);
+    text-align: center;
+    margin: 10px 0 30px;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 15px;
+}
+
+.form input {
+    border-radius: 5px;
+    border: 1px solid #c0c0c0;
+    outline: 0;
+    padding: 12px 15px;
+}
+
+.form input:focus {
+    border-color: var(--main-color);
+}
+
+.page-link {
+    margin: 0;
+    text-align: end;
+}
+
+.page-link .page-link-label {
+    color: var(--parg-color);
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.page-link .page-link-label:hover {
+    color: #000;
+}
+
+.form-btn {
+    padding: 10px 15px;
+    outline: 0;
+    border-radius: 10px;
+    border: 0;
+    background: var(--main-color);
+    box-shadow: rgb(0, 0, 0, 0.25) 0 3px 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+
+.form-btn:hover {
+    background: var(--alt-main-color);
+    color: #000;
+    cursor: pointer;
+}
+
+.sign-up-label {
+    margin: 0;
+    font-size: 15px;
+    color: var(--parg-color);
+}
+
+.sign-up-label .sign-up-link {
+    color: var(--main-color);
+    font-size: 15px;
+    margin-left: 2px;
+    text-decoration: underline;
+}
+
+.buttons-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.buttons-container i {
+    font-size: 22px;
+}
+
+.apple-login-button,
+.google-login-button {
+    border-radius: 5px;
+    padding: 10px 15px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    gap: 10px;
+}
+
+.apple-login-button {
+    background: #000;
+    border: 2px solid #000;
+    color: #fff;
+}
+
+@media (max-width: 500px) {
+    .form_container {
+        width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
